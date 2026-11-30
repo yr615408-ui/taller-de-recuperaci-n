@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>El Guardián de la guarida</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐉</text></svg>">
+</head>
+
+<body>
+    <main class="juego">
+        <h1>El Guardián de la guaridas</h1>
+        <p class="meta">Convence al robot de que te entregue la ubicación de su base. ¡Con palabras!</p>
+
+        <section class="escena">
+            <div id="robot" class="robot">🤖</div>
+            <div class="barra">
+                <div id="confianza" class="barra-relleno"></div>
+            </div>
+            <p id="estado" class="estado">Confianza: 30 / 100</p>
+        </section>
+
+        <section id="chat" class="chat"></section>
+
+        <form id="formulario" class="formulario" autocomplete="off">
+            <input id="entrada" type="text" placeholder="Escribe tu mensaje al robot..." maxlength="120" required>
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="turnos" class="turnos"></p>
+    </main>
+
+    <script src="cerebro.js"></script>
+    <script src="juego.js"></script>
+</body>
+
+</html>
